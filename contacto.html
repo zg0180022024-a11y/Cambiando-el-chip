@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Cambiando el Chip</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Fuente Inter para estética moderna */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navegación Principal Fija -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <span class="text-xl font-bold text-blue-800">
+                        <span class="hidden sm:inline">Banco de Talento & Oportunidades</span>
+                        <span class="sm:hidden">BTC</span>
+                    </span>
+                </div>
+                <!-- Enlaces de Navegación -->
+                <div class="flex space-x-4">
+                    <a href="index.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-blue-700 hover:bg-blue-50 transition duration-150">Inicio</a>
+                    <a href="sobre.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-blue-700 hover:bg-blue-50 transition duration-150">Sobre</a>
+                    <a href="acciones.html" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-blue-700 hover:bg-blue-50 transition duration-150">Acciones</a>
+                    <a href="contacto.html" class="px-3 py-2 rounded-md text-sm font-medium text-blue-700 bg-blue-100 transition duration-150">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto p-4 sm:p-6 lg:p-8">
+
+        <h1 class="text-4xl font-extrabold text-blue-800 mb-8 border-b-4 border-yellow-400 pb-3">
+            Contáctanos
+        </h1>
+
+        <div class="grid lg:grid-cols-3 gap-8">
+
+            <!-- Columna del Formulario de Contacto -->
+            <div class="lg:col-span-2 bg-white p-8 rounded-xl shadow-lg">
+                <h2 class="text-2xl font-bold text-gray-800 mb-6">Envíanos un Mensaje</h2>
+
+                <!-- Formulaire de Contacte (simulación) -->
+                <form action="#" method="POST" onsubmit="event.preventDefault(); alert('¡Gracias por tu mensaje! Pronto nos pondremos en contacto contigo.');">
+                    <div class="mb-4">
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Nombre Completo</label>
+                        <input type="text" id="name" name="name" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition duration-150">
+                    </div>
+                    <div class="mb-4">
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition duration-150">
+                    </div>
+                    <div class="mb-4">
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Tu Mensaje o Consulta</label>
+                        <textarea id="message" name="message" rows="4" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500 transition duration-150"></textarea>
+                    </div>
+                    <div>
+                        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-full shadow-md transition duration-300 transform hover:scale-[1.01]">
+                            Enviar Mensaje
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Columna de Datos de Contacto y Redes -->
+            <div class="lg:col-span-1 space-y-8">
+                <!-- Datos de Contacto -->
+                <div class="bg-blue-800 p-6 rounded-xl shadow-lg text-white">
+                    <h2 class="text-2xl font-bold mb-4">Datos de Contacto</h2>
+                    <ul class="space-y-4">
+                        <li class="flex items-center">
+                            <!-- Icono de Teléfono -->
+                            <svg class="w-6 h-6 mr-3 text-yellow-300 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 3.487a1 1 0 01-.611 1.056l-1.498.748a1 1 0 00-.511 1.071c.338 1.455.997 2.864 1.94 4.137.942 1.273 2.059 2.455 3.376 3.497a1 1 0 001.071-.511l.748-1.498a1 1 0 011.056-.611l3.487.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
+                            <div>
+                                <p class="text-sm font-semibold text-yellow-300">Teléfono</p>
+                                <p>(+34) 123 456 789 (Ficticio)</p>
+                            </div>
+                        </li>
+                        <li class="flex items-center">
+                            <!-- Icono de Correo -->
+                            <svg class="w-6 h-6 mr-3 text-yellow-300 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path></svg>
+                            <div>
+                                <p class="text-sm font-semibold text-yellow-300">Email</p>
+                                <p>contacto@bancotalento.org</p>
+                            </div>
+                        </li>
+                        <li class="flex items-center">
+                            <!-- Icono de Dirección -->
+                            <svg class="w-6 h-6 mr-3 text-yellow-300 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path></svg>
+                            <div>
+                                <p class="text-sm font-semibold text-yellow-300">Dirección Ficticia</p>
+                                <p>C/ Inclusión Laboral, 45, 28001 Madrid, España</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Redes Sociales -->
+                <div class="bg-white p-6 rounded-xl shadow-lg">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">Síguenos en Redes</h2>
+                    <div class="flex space-x-4">
+                        <!-- LinkedIn -->
+                        <a href="#" class="text-gray-600 hover:text-blue-600 transition duration-300" onclick="alert('Funcionalidad Enlace a LinkedIn (Simulación)')">
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.73V1.73C24 .77 23.21 0 22.23 0zM7.27 20.91H3.6V9.07h3.67v11.84zM5.4 7.42c-1.16 0-2.09-.94-2.09-2.09 0-1.16.93-2.09 2.09-2.09 1.16 0 2.09.93 2.09 2.09 0 1.16-.93 2.09-2.09 2.09zm15.53 13.49h-3.66v-5.84c0-1.4-.03-3.21-1.96-3.21-1.96 0-2.26 1.53-2.26 3.11v5.94H9.68V9.07h3.51v1.61h.05c.49-.93 1.7-1.91 3.52-1.91 3.76 0 4.45 2.48 4.45 5.7V20.91z"/></svg>
+                        </a>
+                        <!-- Facebook -->
+                        <a href="#" class="text-gray-600 hover:text-blue-800 transition duration-300" onclick="alert('Funcionalidad Enlace a Facebook (Simulación)')">
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12c0-6.627-5.373-12-12-12S0 5.373 0 12c0 5.99 4.388 10.954 10.125 11.854V15.467H7.078v-3.59h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.234 2.686.234v2.953H15.83c-1.49 0-1.956.925-1.956 1.874v2.24h3.328l-.532 3.59h-2.796v6.387C19.612 22.954 24 18.99 24 12z"/></svg>
+                        </a>
+                        <!-- X (Twitter) -->
+                        <a href="#" class="text-gray-600 hover:text-black transition duration-300" onclick="alert('Funcionalidad Enlace a X/Twitter (Simulación)')">
+                            <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor"><path d="M18.901 1.171h3.68c-.7 3.255-2.214 5.962-4.54 8.118-2.327 2.155-5.385 3.39-9.17 3.39-3.784 0-6.843-1.235-9.17-3.39C-1.897 7.133-3.411 4.426-4.111 1.171h3.68c.677 2.457 1.75 4.39 3.22 5.8 1.47 1.41 3.255 2.11 5.352 2.11 2.096 0 3.882-.7 5.352-2.11 1.47-1.41 2.543-3.343 3.22-5.8zM12 18.73c-2.096 0-3.882-.7-5.352-2.11-1.47-1.41-2.543-3.343-3.22-5.8H6.91c.7 2.457 2.214 4.164 4.54 5.125s5.385 1.444 9.17 1.444c3.784 0 6.843-.483 9.17-1.444s3.84-2.668 4.54-5.125h3.68c-.7 3.255-2.214 5.962-4.54 8.118-2.327 2.155-5.385 3.39-9.17 3.39z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-12 bg-gray-900 text-white p-6 text-center">
+        <p>&copy; 2024 Banco de Talento & Oportunidades. Todos los derechos reservados.</p>
+        <p class="text-sm text-gray-400 mt-2">Cambiando el Chip - Campaña de Inclusión Laboral.</p>
+    </footer>
+
+</body>
+</html>

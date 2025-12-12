@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambiando el Chip | Inclusión Laboral para Adultos Mayores</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Fuente Inter para estética moderna */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Fondo más claro y moderno */
+        }
+        /* Nuevo estilo para el banner: Gradiente con inclinación */
+        .hero-banner-fresh {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); /* Azul profundo a claro */
+            box-shadow: 0 10px 30px rgba(30, 58, 138, 0.4); /* Sombra más pronunciada */
+            transition: transform 0.3s ease;
+        }
+        .hero-banner-fresh:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navegación Principal Fija - Ligeramente más limpia -->
+    <nav class="bg-white shadow-xl sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <span class="text-xl font-extrabold text-blue-900">
+                        <span class="hidden sm:inline">Banco de Talento & Oportunidades</span>
+                        <span class="sm:hidden">BTC</span>
+                    </span>
+                </div>
+                <!-- Enlaces de Navegación -->
+                <div class="flex space-x-2 sm:space-x-4">
+                    <a href="index.html" class="px-3 py-2 rounded-full text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 transition duration-150">Inicio</a>
+                    <a href="sobre.html" class="px-3 py-2 rounded-full text-sm font-medium text-gray-700 hover:text-blue-700 hover:bg-blue-50 transition duration-150">Sobre</a>
+                    <a href="acciones.html" class="px-3 py-2 rounded-full text-sm font-medium text-gray-700 hover:text-blue-700 hover:bg-blue-50 transition duration-150">Acciones</a>
+                    <a href="contacto.html" class="px-3 py-2 rounded-full text-sm font-medium text-gray-700 hover:text-blue-700 hover:bg-blue-50 transition duration-150">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto p-4 sm:p-6 lg:p-8">
+
+        <!-- 1. Banner Principal (Sección INICIO) - Nuevo Estilo -->
+        <header class="hero-banner-fresh rounded-3xl overflow-hidden mb-16 flex flex-col items-center justify-center p-12 sm:p-20 text-center">
+            <div class="p-6">
+                <!-- Icono de un Chip (simulación) -->
+                <svg class="w-16 h-16 text-yellow-300 mx-auto mb-4 animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 10v6m14-6v6M3 13h2m14 0h2M17 4h1a2 2 0 012 2v10a2 2 0 01-2 2h-1M7 4H6a2 2 0 00-2 2v10a2 2 0 002 2h1M9 8h6l-3 6-3-6z"></path></svg>
+                
+                <h1 class="text-5xl sm:text-7xl font-extrabold text-white mb-4 leading-tight">
+                    Cambiando el Chip
+                </h1>
+                <p class="text-xl sm:text-3xl text-yellow-400 font-light italic">
+                    "El talento no caduca, se enriquece. Contrata experiencia, contrata futuro."
+                </p>
+            </div>
+        </header>
+
+        <!-- 2. Presentación de Campaña - Estilo en Tarjeta -->
+        <section class="mb-16 bg-white p-8 rounded-3xl shadow-2xl border-t-8 border-blue-500">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 pb-2 text-center">Nuestra Misión: Incluir la Experiencia</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-4 text-gray-700 text-lg">
+                    <p>
+                        La campaña **"Cambiando el Chip: Inclusión Laboral para Adultos Mayores"** nació para desafiar el edadismo corporativo y revalorizar la trayectoria profesional de los mayores de 50 años. Creemos firmemente que la experiencia, la estabilidad y el compromiso de este segmento son un activo estratégico inigualable.
+                    </p>
+                    <p>
+                        Buscamos conectar a empresas que necesitan talento especializado y estable (Público A) con profesionales senior que buscan dignidad laboral, complementar ingresos y sentirse activos (Público B).
+                    </p>
+                    <div class="mt-6 p-4 bg-yellow-50 rounded-lg border-l-4 border-yellow-500">
+                        <p class="font-bold text-xl text-blue-700">
+                            ¡Es hora de reconocer el valor de los años! Únete al Banco de Talento.
+                        </p>
+                    </div>
+                </div>
+                <div>
+                    <!-- Placeholder de imagen representativa -->
+                    <img src="https://placehold.co/600x400/4a5568/ffffff?text=Equipo+Intergeneracional" alt="Equipo de trabajo intergeneracional" class="rounded-2xl shadow-xl w-full hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]">
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Llamado de Acción (CTA) - Estilo con Foco en Interacción -->
+        <section class="bg-blue-900 p-10 rounded-3xl text-center shadow-2xl">
+            <h3 class="text-3xl font-extrabold text-white mb-4">¿Quién eres tú en esta historia?</h3>
+            <p class="text-xl text-blue-300 mb-10">Selecciona tu perfil y únete al cambio.</p>
+
+            <div class="flex flex-col sm:flex-row justify-center space-y-6 sm:space-y-0 sm:space-x-12">
+                
+                <!-- Tarjeta/Botón: Talento Senior -->
+                <div class="bg-yellow-400 p-6 rounded-2xl shadow-lg border-b-4 border-yellow-600 transition duration-300 hover:shadow-xl hover:translate-y-[-4px]">
+                    <p class="text-2xl font-bold text-blue-900 mb-3">Talento Senior</p>
+                    <p class="text-blue-800 mb-4">Busco revalidar mi experiencia y seguir activo.</p>
+                    <a href="#" class="inline-block bg-blue-800 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105" onclick="alert('Funcionalidad Enlace: Empleo Jaén (Simulación de redirección)')">
+                        Soy un Profesional Senior
+                    </a>
+                </div>
+                
+                <!-- Tarjeta/Botón: Empresas -->
+                <div class="bg-white p-6 rounded-2xl shadow-lg border-b-4 border-gray-300 transition duration-300 hover:shadow-xl hover:translate-y-[-4px]">
+                    <p class="text-2xl font-bold text-blue-900 mb-3">Empresas</p>
+                    <p class="text-gray-600 mb-4">Busco experiencia, estabilidad y mentoría.</p>
+                    <a href="#" class="inline-block bg-blue-800 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105" onclick="alert('Funcionalidad Enlace: Banca Talento BO (Simulación de redirección)')">
+                        Somos una Empresa
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer - Más elegante -->
+    <footer class="mt-20 bg-gray-900 text-white p-8 text-center border-t-4 border-blue-600">
+        <p class="text-lg font-semibold">&copy; 2024 Banco de Talento & Oportunidades.</p>
+        <p class="text-sm text-gray-400 mt-2">Cambiando el Chip - Campaña de Inclusión Laboral | Talento que no caduca.</p>
+    </footer>
+
+</body>
+</html>
